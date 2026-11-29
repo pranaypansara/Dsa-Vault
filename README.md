@@ -25,7 +25,7 @@ Dsa/
 ├── Stack/                    (2)
 ├── Recursion/                (2)
 ├── Backtracking/             (5)
-├── Greedy/                   (4)
+├── Greedy/                   (5)
 ├── Dynamic-Programming/      (4)
 ├── Bit-Manipulation/         (2)
 ├── Math/                     (2)
@@ -45,16 +45,16 @@ The numbers in parentheses indicate the number of LeetCode solutions in each fol
 
 Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 
-84 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
+85 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
 
 ### Progress
 
 | Difficulty | Problems |
 | --- | ---: |
-| Easy | 32 |
+| Easy | 33 |
 | Medium | 51 |
 | Hard | 1 |
-| **Total** | **84** |
+| **Total** | **85** |
 
 ### Problems by topic
 
@@ -71,7 +71,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | [Stack](Stack/) | 2 |
 | [Recursion](Recursion/) | 2 |
 | [Backtracking](Backtracking/) | 5 |
-| [Greedy](Greedy/) | 4 |
+| [Greedy](Greedy/) | 5 |
 | [Dynamic-Programming](Dynamic-Programming/) | 4 |
 | [Bit-Manipulation](Bit-Manipulation/) | 2 |
 | [Math](Math/) | 2 |
@@ -165,6 +165,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | 3968 | [Maximum Manhattan Distance After All Moves](Strings/3968_Maximum_Manhattan_Distance_After_All_Moves.java) | Medium | Strings |
 | 3969 | [Valid Subarrays With Matching Sum Digits I](Arrays/3969_Valid_Subarrays_With_Matching_Sum_Digits_I.java) | Medium | Arrays |
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](Graphs/3970_Shortest_Path_With_At_Most_K_Consecutive_Identical_Characters.java) | Medium | Graphs |
+| 4116 | [Assign Umbrella on Rainy Days](Greedy/4116_Assign_Umbrella_on_Rainy_Days.java) | Easy | Greedy |
 
 ## Learning resources
 
