@@ -14,7 +14,7 @@ A collection of my Java practice and data structures & algorithms work. It docum
 Dsa/
 ├── Java-Basics/
 ├── OOP/
-├── Arrays/                   (14)
+├── Arrays/                   (15)
 ├── Strings/                  (9)
 ├── Hashing/                  (5)
 ├── Two-Pointers/             (5)
@@ -45,22 +45,22 @@ The numbers in parentheses indicate the number of LeetCode solutions in each fol
 
 Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 
-87 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
+88 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
 
 ### Progress
 
 | Difficulty | Problems |
 | --- | ---: |
-| Easy | 33 |
+| Easy | 34 |
 | Medium | 53 |
 | Hard | 1 |
-| **Total** | **87** |
+| **Total** | **88** |
 
 ### Problems by topic
 
 | Topic | Problems |
 | --- | ---: |
-| [Arrays](Arrays/) | 14 |
+| [Arrays](Arrays/) | 15 |
 | [Strings](Strings/) | 9 |
 | [Hashing](Hashing/) | 5 |
 | [Two-Pointers](Two-Pointers/) | 5 |
@@ -168,6 +168,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | 4116 | [Assign Umbrella on Rainy Days](Greedy/4116_Assign_Umbrella_on_Rainy_Days.java) | Easy | Greedy |
 | 4117 | [Minimum Range After Sum Operations](Math/4117_Minimum_Range_After_Sum_Operations.java) | Medium | Math |
 | 4118 | [Minimum Operations to Make Mountain Array I](Dynamic-Programming/4118_Minimum_Operations_to_Make_Mountain_Array_I.java) | Medium | Dynamic-Programming |
+| 4120 | [Count Dominant Elements](Arrays/4120_Count_Dominant_Elements.java) | Easy | Arrays |
 
 ## Learning resources
 
