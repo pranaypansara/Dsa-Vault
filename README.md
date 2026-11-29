@@ -15,7 +15,7 @@ Dsa/
 ├── Java-Basics/
 ├── OOP/
 ├── Arrays/                   (14)
-├── Strings/                  (8)
+├── Strings/                  (9)
 ├── Hashing/                  (5)
 ├── Two-Pointers/             (5)
 ├── Sliding-Window/           (1)
@@ -45,23 +45,23 @@ The numbers in parentheses indicate the number of LeetCode solutions in each fol
 
 Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 
-82 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
+83 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
 
 ### Progress
 
 | Difficulty | Problems |
 | --- | ---: |
-| Easy | 31 |
+| Easy | 32 |
 | Medium | 50 |
 | Hard | 1 |
-| **Total** | **82** |
+| **Total** | **83** |
 
 ### Problems by topic
 
 | Topic | Problems |
 | --- | ---: |
 | [Arrays](Arrays/) | 14 |
-| [Strings](Strings/) | 8 |
+| [Strings](Strings/) | 9 |
 | [Hashing](Hashing/) | 5 |
 | [Two-Pointers](Two-Pointers/) | 5 |
 | [Sliding-Window](Sliding-Window/) | 1 |
@@ -158,6 +158,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | 1901 | [Find a Peak Element II](Binary-Search/1901_Find_a_Peak_Element_II.java) | Medium | Binary-Search |
 | 1903 | [Largest Odd Number in String](Strings/1903_Largest_Odd_Number_in_String.java) | Easy | Strings |
 | 2095 | [Delete the Middle Node of a Linked List](Linked-List/2095_Delete_the_Middle_Node_of_a_Linked_List.java) | Medium | Linked-List |
+| 2124 | [Check if All A's Appears Before All B's](Strings/2124_Check_if_All_As_Appears_Before_All_Bs.java) | Easy | Strings |
 | 2149 | [Rearrange Array Elements by Sign](Arrays/2149_Rearrange_Array_Elements_by_Sign.java) | Medium | Arrays |
 | 3838 | [Weighted Word Mapping](Strings/3838_Weighted_Word_Mapping.java) | Easy | Strings |
 | 3968 | [Maximum Manhattan Distance After All Moves](Strings/3968_Maximum_Manhattan_Distance_After_All_Moves.java) | Medium | Strings |
