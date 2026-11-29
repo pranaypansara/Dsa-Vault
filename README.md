@@ -26,7 +26,7 @@ Dsa/
 ├── Recursion/                (2)
 ├── Backtracking/             (5)
 ├── Greedy/                   (5)
-├── Dynamic-Programming/      (4)
+├── Dynamic-Programming/      (5)
 ├── Bit-Manipulation/         (2)
 ├── Math/                     (3)
 ├── Graphs/                   (1)
@@ -45,16 +45,16 @@ The numbers in parentheses indicate the number of LeetCode solutions in each fol
 
 Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 
-86 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
+87 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
 
 ### Progress
 
 | Difficulty | Problems |
 | --- | ---: |
 | Easy | 33 |
-| Medium | 52 |
+| Medium | 53 |
 | Hard | 1 |
-| **Total** | **86** |
+| **Total** | **87** |
 
 ### Problems by topic
 
@@ -72,7 +72,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | [Recursion](Recursion/) | 2 |
 | [Backtracking](Backtracking/) | 5 |
 | [Greedy](Greedy/) | 5 |
-| [Dynamic-Programming](Dynamic-Programming/) | 4 |
+| [Dynamic-Programming](Dynamic-Programming/) | 5 |
 | [Bit-Manipulation](Bit-Manipulation/) | 2 |
 | [Math](Math/) | 3 |
 | [Graphs](Graphs/) | 1 |
@@ -167,6 +167,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](Graphs/3970_Shortest_Path_With_At_Most_K_Consecutive_Identical_Characters.java) | Medium | Graphs |
 | 4116 | [Assign Umbrella on Rainy Days](Greedy/4116_Assign_Umbrella_on_Rainy_Days.java) | Easy | Greedy |
 | 4117 | [Minimum Range After Sum Operations](Math/4117_Minimum_Range_After_Sum_Operations.java) | Medium | Math |
+| 4118 | [Minimum Operations to Make Mountain Array I](Dynamic-Programming/4118_Minimum_Operations_to_Make_Mountain_Array_I.java) | Medium | Dynamic-Programming |
 
 ## Learning resources
 
