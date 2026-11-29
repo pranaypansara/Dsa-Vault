@@ -29,7 +29,7 @@ Dsa/
 ├── Dynamic-Programming/      (5)
 ├── Bit-Manipulation/         (2)
 ├── Math/                     (3)
-├── Graphs/                   (1)
+├── Graphs/                   (2)
 └── README.md
 ```
 
@@ -45,16 +45,16 @@ The numbers in parentheses indicate the number of LeetCode solutions in each fol
 
 Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 
-89 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
+90 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
 
 ### Progress
 
 | Difficulty | Problems |
 | --- | ---: |
 | Easy | 34 |
-| Medium | 54 |
+| Medium | 55 |
 | Hard | 1 |
-| **Total** | **89** |
+| **Total** | **90** |
 
 ### Problems by topic
 
@@ -75,7 +75,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | [Dynamic-Programming](Dynamic-Programming/) | 5 |
 | [Bit-Manipulation](Bit-Manipulation/) | 2 |
 | [Math](Math/) | 3 |
-| [Graphs](Graphs/) | 1 |
+| [Graphs](Graphs/) | 2 |
 
 ### All problems
 
@@ -170,6 +170,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | 4118 | [Minimum Operations to Make Mountain Array I](Dynamic-Programming/4118_Minimum_Operations_to_Make_Mountain_Array_I.java) | Medium | Dynamic-Programming |
 | 4120 | [Count Dominant Elements](Arrays/4120_Count_Dominant_Elements.java) | Easy | Arrays |
 | 4121 | [Minimum Cost to Make All Array Elements Equal](Hashing/4121_Minimum_Cost_to_Make_All_Array_Elements_Equal.java) | Medium | Hashing |
+| 4122 | [Earliest Signal Activation Times](Graphs/4122_Earliest_Signal_Activation_Times.java) | Medium | Graphs |
 
 ## Learning resources
 
