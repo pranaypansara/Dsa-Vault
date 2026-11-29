@@ -27,7 +27,7 @@ Dsa/
 ├── Greedy/                   (4)
 ├── Dynamic-Programming/      (4)
 ├── Bit-Manipulation/         (2)
-├── Math/                     (1)
+├── Math/                     (2)
 ├── Graphs/                   (1)
 └── README.md
 ```
@@ -38,22 +38,22 @@ The numbers in parentheses indicate the number of LeetCode solutions in each fol
 
 - Java basics: syntax, variables, data types, and console output
 - Object-oriented programming: classes, objects, fields, methods, constructors, and overloading
-- LeetCode practice: arrays, strings, hashing, two pointers, binary search, sorting, linked lists, stacks, recursion, backtracking, greedy, dynamic programming, bit manipulation, math, and graphs
+- LeetCode practice: arrays, strings, hashing, two pointers, sliding window, binary search, sorting, linked lists, stacks, recursion, backtracking, greedy, dynamic programming, bit manipulation, math, and graphs
 
 ## LeetCode solutions
 
 Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 
-80 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
+81 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
 
 ### Progress
 
 | Difficulty | Problems |
 | --- | ---: |
-| Easy | 30 |
+| Easy | 31 |
 | Medium | 49 |
 | Hard | 1 |
-| **Total** | **80** |
+| **Total** | **81** |
 
 ### Problems by topic
 
@@ -72,7 +72,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | [Greedy](Greedy/) | 4 |
 | [Dynamic-Programming](Dynamic-Programming/) | 4 |
 | [Bit-Manipulation](Bit-Manipulation/) | 2 |
-| [Math](Math/) | 1 |
+| [Math](Math/) | 2 |
 | [Graphs](Graphs/) | 1 |
 
 ### All problems
@@ -82,6 +82,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | 1 | [Two Sum](Hashing/0001_Two_Sum.java) | Easy | Hashing |
 | 5 | [Longest Palindromic Substring](Strings/0005_Longest_Palindromic_Substring.java) | Medium | Strings |
 | 8 | [String to Integer (atoi)](Strings/0008_String_to_Integer_atoi.java) | Medium | Strings |
+| 9 | [Palindrome Number](Math/0009_Palindrome_Number.java) | Easy | Math |
 | 13 | [Roman to Integer](Hashing/0013_Roman_to_Integer.java) | Easy | Hashing |
 | 14 | [Longest Common Prefix](Strings/0014_Longest_Common_Prefix.java) | Easy | Strings |
 | 15 | [3Sum](Two-Pointers/0015_3Sum.java) | Medium | Two-Pointers |
