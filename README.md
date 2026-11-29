@@ -28,7 +28,7 @@ Dsa/
 ├── Greedy/                   (5)
 ├── Dynamic-Programming/      (4)
 ├── Bit-Manipulation/         (2)
-├── Math/                     (2)
+├── Math/                     (3)
 ├── Graphs/                   (1)
 └── README.md
 ```
@@ -45,16 +45,16 @@ The numbers in parentheses indicate the number of LeetCode solutions in each fol
 
 Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 
-85 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
+86 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
 
 ### Progress
 
 | Difficulty | Problems |
 | --- | ---: |
 | Easy | 33 |
-| Medium | 51 |
+| Medium | 52 |
 | Hard | 1 |
-| **Total** | **85** |
+| **Total** | **86** |
 
 ### Problems by topic
 
@@ -74,7 +74,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | [Greedy](Greedy/) | 5 |
 | [Dynamic-Programming](Dynamic-Programming/) | 4 |
 | [Bit-Manipulation](Bit-Manipulation/) | 2 |
-| [Math](Math/) | 2 |
+| [Math](Math/) | 3 |
 | [Graphs](Graphs/) | 1 |
 
 ### All problems
@@ -166,6 +166,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | 3969 | [Valid Subarrays With Matching Sum Digits I](Arrays/3969_Valid_Subarrays_With_Matching_Sum_Digits_I.java) | Medium | Arrays |
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](Graphs/3970_Shortest_Path_With_At_Most_K_Consecutive_Identical_Characters.java) | Medium | Graphs |
 | 4116 | [Assign Umbrella on Rainy Days](Greedy/4116_Assign_Umbrella_on_Rainy_Days.java) | Easy | Greedy |
+| 4117 | [Minimum Range After Sum Operations](Math/4117_Minimum_Range_After_Sum_Operations.java) | Medium | Math |
 
 ## Learning resources
 
