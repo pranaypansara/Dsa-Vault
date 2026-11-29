@@ -20,7 +20,7 @@ Dsa/
 ├── Two-Pointers/             (5)
 ├── Sliding-Window/           (1)
 ├── Binary-Search/            (15)
-├── Sorting/                  (2)
+├── Sorting/                  (3)
 ├── Linked-List/              (10)
 ├── Stack/                    (2)
 ├── Recursion/                (2)
@@ -45,16 +45,16 @@ The numbers in parentheses indicate the number of LeetCode solutions in each fol
 
 Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 
-83 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
+84 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
 
 ### Progress
 
 | Difficulty | Problems |
 | --- | ---: |
 | Easy | 32 |
-| Medium | 50 |
+| Medium | 51 |
 | Hard | 1 |
-| **Total** | **83** |
+| **Total** | **84** |
 
 ### Problems by topic
 
@@ -66,7 +66,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | [Two-Pointers](Two-Pointers/) | 5 |
 | [Sliding-Window](Sliding-Window/) | 1 |
 | [Binary-Search](Binary-Search/) | 15 |
-| [Sorting](Sorting/) | 2 |
+| [Sorting](Sorting/) | 3 |
 | [Linked-List](Linked-List/) | 10 |
 | [Stack](Stack/) | 2 |
 | [Recursion](Recursion/) | 2 |
@@ -160,6 +160,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | 2095 | [Delete the Middle Node of a Linked List](Linked-List/2095_Delete_the_Middle_Node_of_a_Linked_List.java) | Medium | Linked-List |
 | 2124 | [Check if All A's Appears Before All B's](Strings/2124_Check_if_All_As_Appears_Before_All_Bs.java) | Easy | Strings |
 | 2149 | [Rearrange Array Elements by Sign](Arrays/2149_Rearrange_Array_Elements_by_Sign.java) | Medium | Arrays |
+| 2406 | [Divide Intervals Into Minimum Number of Groups](Sorting/2406_Divide_Intervals_Into_Minimum_Number_of_Groups.java) | Medium | Sorting |
 | 3838 | [Weighted Word Mapping](Strings/3838_Weighted_Word_Mapping.java) | Easy | Strings |
 | 3968 | [Maximum Manhattan Distance After All Moves](Strings/3968_Maximum_Manhattan_Distance_After_All_Moves.java) | Medium | Strings |
 | 3969 | [Valid Subarrays With Matching Sum Digits I](Arrays/3969_Valid_Subarrays_With_Matching_Sum_Digits_I.java) | Medium | Arrays |
