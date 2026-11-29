@@ -18,6 +18,7 @@ Dsa/
 ├── Strings/                  (8)
 ├── Hashing/                  (5)
 ├── Two-Pointers/             (5)
+├── Sliding-Window/           (1)
 ├── Binary-Search/            (15)
 ├── Sorting/                  (2)
 ├── Linked-List/              (10)
@@ -44,16 +45,16 @@ The numbers in parentheses indicate the number of LeetCode solutions in each fol
 
 Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 
-81 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
+82 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
 
 ### Progress
 
 | Difficulty | Problems |
 | --- | ---: |
 | Easy | 31 |
-| Medium | 49 |
+| Medium | 50 |
 | Hard | 1 |
-| **Total** | **81** |
+| **Total** | **82** |
 
 ### Problems by topic
 
@@ -63,6 +64,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | [Strings](Strings/) | 8 |
 | [Hashing](Hashing/) | 5 |
 | [Two-Pointers](Two-Pointers/) | 5 |
+| [Sliding-Window](Sliding-Window/) | 1 |
 | [Binary-Search](Binary-Search/) | 15 |
 | [Sorting](Sorting/) | 2 |
 | [Linked-List](Linked-List/) | 10 |
@@ -149,6 +151,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | 1021 | [Remove Outermost Parentheses](Stack/1021_Remove_Outermost_Parentheses.java) | Easy | Stack |
 | 1283 | [Find the Smallest Divisor Given a Threshold](Binary-Search/1283_Find_the_Smallest_Divisor_Given_a_Threshold.java) | Medium | Binary-Search |
 | 1342 | [Number of Steps to Reduce a Number to Zero](Recursion/1342_Number_of_Steps_to_Reduce_a_Number_to_Zero.java) | Easy | Recursion |
+| 1423 | [Maximum Points You Can Obtain from Cards](Sliding-Window/1423_Maximum_Points_You_Can_Obtain_from_Cards.java) | Medium | Sliding-Window |
 | 1482 | [Minimum Number of Days to Make m Bouquets](Binary-Search/1482_Minimum_Number_of_Days_to_Make_m_Bouquets.java) | Medium | Binary-Search |
 | 1614 | [Maximum Nesting Depth of the Parentheses](Stack/1614_Maximum_Nesting_Depth_of_the_Parentheses.java) | Easy | Stack |
 | 1752 | [Check if Array Is Sorted and Rotated](Arrays/1752_Check_if_Array_Is_Sorted_and_Rotated.java) | Easy | Arrays |
