@@ -26,7 +26,7 @@ Dsa/
 ├── Recursion/                (2)
 ├── Backtracking/             (5)
 ├── Greedy/                   (5)
-├── Dynamic-Programming/      (5)
+├── Dynamic-Programming/      (6)
 ├── Bit-Manipulation/         (2)
 ├── Math/                     (3)
 ├── Graphs/                   (2)
@@ -45,7 +45,7 @@ The numbers in parentheses indicate the number of LeetCode solutions in each fol
 
 Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 
-90 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
+91 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
 
 ### Progress
 
@@ -53,8 +53,8 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | --- | ---: |
 | Easy | 34 |
 | Medium | 55 |
-| Hard | 1 |
-| **Total** | **90** |
+| Hard | 2 |
+| **Total** | **91** |
 
 ### Problems by topic
 
@@ -72,7 +72,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | [Recursion](Recursion/) | 2 |
 | [Backtracking](Backtracking/) | 5 |
 | [Greedy](Greedy/) | 5 |
-| [Dynamic-Programming](Dynamic-Programming/) | 5 |
+| [Dynamic-Programming](Dynamic-Programming/) | 6 |
 | [Bit-Manipulation](Bit-Manipulation/) | 2 |
 | [Math](Math/) | 3 |
 | [Graphs](Graphs/) | 2 |
@@ -171,6 +171,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | 4120 | [Count Dominant Elements](Arrays/4120_Count_Dominant_Elements.java) | Easy | Arrays |
 | 4121 | [Minimum Cost to Make All Array Elements Equal](Hashing/4121_Minimum_Cost_to_Make_All_Array_Elements_Equal.java) | Medium | Hashing |
 | 4122 | [Earliest Signal Activation Times](Graphs/4122_Earliest_Signal_Activation_Times.java) | Medium | Graphs |
+| 4123 | [Minimum Cost to Delete Array](Dynamic-Programming/4123_Minimum_Cost_to_Delete_Array.java) | Hard | Dynamic-Programming |
 
 ## Learning resources
 
