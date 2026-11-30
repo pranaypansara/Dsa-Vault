@@ -18,7 +18,7 @@ Dsa/
 ├── Strings/                  (9)
 ├── Hashing/                  (6)
 ├── Two-Pointers/             (5)
-├── Sliding-Window/           (1)
+├── Sliding-Window/           (2)
 ├── Binary-Search/            (15)
 ├── Sorting/                  (3)
 ├── Linked-List/              (10)
@@ -45,16 +45,16 @@ The numbers in parentheses indicate the number of LeetCode solutions in each fol
 
 Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 
-91 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
+92 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
 
 ### Progress
 
 | Difficulty | Problems |
 | --- | ---: |
 | Easy | 34 |
-| Medium | 55 |
+| Medium | 56 |
 | Hard | 2 |
-| **Total** | **91** |
+| **Total** | **92** |
 
 ### Problems by topic
 
@@ -64,7 +64,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | [Strings](Strings/) | 9 |
 | [Hashing](Hashing/) | 6 |
 | [Two-Pointers](Two-Pointers/) | 5 |
-| [Sliding-Window](Sliding-Window/) | 1 |
+| [Sliding-Window](Sliding-Window/) | 2 |
 | [Binary-Search](Binary-Search/) | 15 |
 | [Sorting](Sorting/) | 3 |
 | [Linked-List](Linked-List/) | 10 |
@@ -82,6 +82,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | # | Problem | Difficulty | Topic |
 | ---: | --- | --- | --- |
 | 1 | [Two Sum](Hashing/0001_Two_Sum.java) | Easy | Hashing |
+| 3 | [Longest Substring Without Repeating Characters](Sliding-Window/0003_Longest_Substring_Without_Repeating_Characters.java) | Medium | Sliding-Window |
 | 5 | [Longest Palindromic Substring](Strings/0005_Longest_Palindromic_Substring.java) | Medium | Strings |
 | 8 | [String to Integer (atoi)](Strings/0008_String_to_Integer_atoi.java) | Medium | Strings |
 | 9 | [Palindrome Number](Math/0009_Palindrome_Number.java) | Easy | Math |
