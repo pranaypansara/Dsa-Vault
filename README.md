@@ -18,7 +18,7 @@ Dsa/
 ├── Strings/                  (9)
 ├── Hashing/                  (6)
 ├── Two-Pointers/             (5)
-├── Sliding-Window/           (3)
+├── Sliding-Window/           (4)
 ├── Binary-Search/            (15)
 ├── Sorting/                  (3)
 ├── Linked-List/              (10)
@@ -45,16 +45,16 @@ The numbers in parentheses indicate the number of LeetCode solutions in each fol
 
 Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 
-93 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
+94 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
 
 ### Progress
 
 | Difficulty | Problems |
 | --- | ---: |
 | Easy | 34 |
-| Medium | 57 |
+| Medium | 58 |
 | Hard | 2 |
-| **Total** | **93** |
+| **Total** | **94** |
 
 ### Problems by topic
 
@@ -64,7 +64,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | [Strings](Strings/) | 9 |
 | [Hashing](Hashing/) | 6 |
 | [Two-Pointers](Two-Pointers/) | 5 |
-| [Sliding-Window](Sliding-Window/) | 3 |
+| [Sliding-Window](Sliding-Window/) | 4 |
 | [Binary-Search](Binary-Search/) | 15 |
 | [Sorting](Sorting/) | 3 |
 | [Linked-List](Linked-List/) | 10 |
@@ -148,6 +148,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | 860 | [Lemonade Change](Greedy/0860_Lemonade_Change.java) | Easy | Greedy |
 | 875 | [Koko Eating Bananas](Binary-Search/0875_Koko_Eating_Bananas.java) | Medium | Binary-Search |
 | 876 | [Middle of the Linked List](Linked-List/0876_Middle_of_the_Linked_List.java) | Easy | Linked-List |
+| 904 | [Fruit Into Baskets](Sliding-Window/0904_Fruit_Into_Baskets.java) | Medium | Sliding-Window |
 | 1004 | [Max Consecutive Ones III](Sliding-Window/1004_Max_Consecutive_Ones_III.java) | Medium | Sliding-Window |
 | 1011 | [Capacity To Ship Packages Within D Days](Binary-Search/1011_Capacity_To_Ship_Packages_Within_D_Days.java) | Medium | Binary-Search |
 | 1021 | [Remove Outermost Parentheses](Stack/1021_Remove_Outermost_Parentheses.java) | Easy | Stack |
