@@ -15,7 +15,7 @@ Dsa/
 ├── Java-Basics/
 ├── OOP/
 ├── Arrays/                   (15)
-├── Strings/                  (9)
+├── Strings/                  (10)
 ├── Hashing/                  (6)
 ├── Two-Pointers/             (5)
 ├── Sliding-Window/           (4)
@@ -45,23 +45,23 @@ The numbers in parentheses indicate the number of LeetCode solutions in each fol
 
 Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 
-94 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
+95 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
 
 ### Progress
 
 | Difficulty | Problems |
 | --- | ---: |
 | Easy | 34 |
-| Medium | 58 |
+| Medium | 59 |
 | Hard | 2 |
-| **Total** | **94** |
+| **Total** | **95** |
 
 ### Problems by topic
 
 | Topic | Problems |
 | --- | ---: |
 | [Arrays](Arrays/) | 15 |
-| [Strings](Strings/) | 9 |
+| [Strings](Strings/) | 10 |
 | [Hashing](Hashing/) | 6 |
 | [Two-Pointers](Two-Pointers/) | 5 |
 | [Sliding-Window](Sliding-Window/) | 4 |
@@ -84,6 +84,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | 1 | [Two Sum](Hashing/0001_Two_Sum.java) | Easy | Hashing |
 | 3 | [Longest Substring Without Repeating Characters](Sliding-Window/0003_Longest_Substring_Without_Repeating_Characters.java) | Medium | Sliding-Window |
 | 5 | [Longest Palindromic Substring](Strings/0005_Longest_Palindromic_Substring.java) | Medium | Strings |
+| 6 | [ZigZag Conversion](Strings/0006_ZigZag_Conversion.java) | Medium | Strings |
 | 8 | [String to Integer (atoi)](Strings/0008_String_to_Integer_atoi.java) | Medium | Strings |
 | 9 | [Palindrome Number](Math/0009_Palindrome_Number.java) | Easy | Math |
 | 13 | [Roman to Integer](Hashing/0013_Roman_to_Integer.java) | Easy | Hashing |
