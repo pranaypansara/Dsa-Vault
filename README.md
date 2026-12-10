@@ -18,7 +18,7 @@ Dsa/
 ├── Strings/                  (10)
 ├── Hashing/                  (7)
 ├── Two-Pointers/             (5)
-├── Sliding-Window/           (5)
+├── Sliding-Window/           (6)
 ├── Binary-Search/            (15)
 ├── Sorting/                  (3)
 ├── Linked-List/              (11)
@@ -45,16 +45,16 @@ The numbers in parentheses indicate the number of LeetCode solutions in each fol
 
 Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 
-98 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
+99 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
 
 ### Progress
 
 | Difficulty | Problems |
 | --- | ---: |
 | Easy | 34 |
-| Medium | 62 |
+| Medium | 63 |
 | Hard | 2 |
-| **Total** | **98** |
+| **Total** | **99** |
 
 ### Problems by topic
 
@@ -64,7 +64,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | [Strings](Strings/) | 10 |
 | [Hashing](Hashing/) | 7 |
 | [Two-Pointers](Two-Pointers/) | 5 |
-| [Sliding-Window](Sliding-Window/) | 5 |
+| [Sliding-Window](Sliding-Window/) | 6 |
 | [Binary-Search](Binary-Search/) | 15 |
 | [Sorting](Sorting/) | 3 |
 | [Linked-List](Linked-List/) | 11 |
@@ -160,6 +160,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | 1358 | [Number of Substrings Containing All Three Characters](Sliding-Window/1358_Number_of_Substrings_Containing_All_Three_Characters.java) | Medium | Sliding-Window |
 | 1423 | [Maximum Points You Can Obtain from Cards](Sliding-Window/1423_Maximum_Points_You_Can_Obtain_from_Cards.java) | Medium | Sliding-Window |
 | 1482 | [Minimum Number of Days to Make m Bouquets](Binary-Search/1482_Minimum_Number_of_Days_to_Make_m_Bouquets.java) | Medium | Binary-Search |
+| 1493 | [Longest Subarray of 1's After Deleting One Element](Sliding-Window/1493_Longest_Subarray_of_1_s_After_Deleting_One_Element.java) | Medium | Sliding-Window |
 | 1614 | [Maximum Nesting Depth of the Parentheses](Stack/1614_Maximum_Nesting_Depth_of_the_Parentheses.java) | Easy | Stack |
 | 1752 | [Check if Array Is Sorted and Rotated](Arrays/1752_Check_if_Array_Is_Sorted_and_Rotated.java) | Easy | Arrays |
 | 1901 | [Find a Peak Element II](Binary-Search/1901_Find_a_Peak_Element_II.java) | Medium | Binary-Search |
