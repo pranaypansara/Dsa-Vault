@@ -21,7 +21,7 @@ Dsa/
 ├── Sliding-Window/           (4)
 ├── Binary-Search/            (15)
 ├── Sorting/                  (3)
-├── Linked-List/              (10)
+├── Linked-List/              (11)
 ├── Stack/                    (2)
 ├── Recursion/                (2)
 ├── Backtracking/             (5)
@@ -45,16 +45,16 @@ The numbers in parentheses indicate the number of LeetCode solutions in each fol
 
 Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 
-95 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
+96 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
 
 ### Progress
 
 | Difficulty | Problems |
 | --- | ---: |
 | Easy | 34 |
-| Medium | 59 |
+| Medium | 60 |
 | Hard | 2 |
-| **Total** | **95** |
+| **Total** | **96** |
 
 ### Problems by topic
 
@@ -67,7 +67,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | [Sliding-Window](Sliding-Window/) | 4 |
 | [Binary-Search](Binary-Search/) | 15 |
 | [Sorting](Sorting/) | 3 |
-| [Linked-List](Linked-List/) | 10 |
+| [Linked-List](Linked-List/) | 11 |
 | [Stack](Stack/) | 2 |
 | [Recursion](Recursion/) | 2 |
 | [Backtracking](Backtracking/) | 5 |
@@ -107,6 +107,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | 55 | [Jump Game](Greedy/0055_Jump_Game.java) | Medium | Greedy |
 | 56 | [Merge Intervals](Sorting/0056_Merge_Intervals.java) | Medium | Sorting |
 | 57 | [Insert Interval](Arrays/0057_Insert_Interval.java) | Medium | Arrays |
+| 61 | [Rotate List](Linked-List/0061_Rotate_List.java) | Medium | Linked-List |
 | 73 | [Set Matrix Zeroes](Arrays/0073_Set_Matrix_Zeroes.java) | Medium | Arrays |
 | 74 | [Search a 2D Matrix](Binary-Search/0074_Search_a_2D_Matrix.java) | Medium | Binary-Search |
 | 75 | [Sort Colors](Sorting/0075_Sort_Colors.java) | Medium | Sorting |
