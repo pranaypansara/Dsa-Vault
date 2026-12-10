@@ -18,7 +18,7 @@ Dsa/
 ├── Strings/                  (10)
 ├── Hashing/                  (7)
 ├── Two-Pointers/             (5)
-├── Sliding-Window/           (4)
+├── Sliding-Window/           (5)
 ├── Binary-Search/            (15)
 ├── Sorting/                  (3)
 ├── Linked-List/              (11)
@@ -45,16 +45,16 @@ The numbers in parentheses indicate the number of LeetCode solutions in each fol
 
 Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 
-97 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
+98 solved problems are included using the latest accepted Java submission for each problem. Each file contains the original accepted logic and a header with the problem metadata. No editorial or third-party solutions are included.
 
 ### Progress
 
 | Difficulty | Problems |
 | --- | ---: |
 | Easy | 34 |
-| Medium | 61 |
+| Medium | 62 |
 | Hard | 2 |
-| **Total** | **97** |
+| **Total** | **98** |
 
 ### Problems by topic
 
@@ -64,7 +64,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | [Strings](Strings/) | 10 |
 | [Hashing](Hashing/) | 7 |
 | [Two-Pointers](Two-Pointers/) | 5 |
-| [Sliding-Window](Sliding-Window/) | 4 |
+| [Sliding-Window](Sliding-Window/) | 5 |
 | [Binary-Search](Binary-Search/) | 15 |
 | [Sorting](Sorting/) | 3 |
 | [Linked-List](Linked-List/) | 11 |
@@ -157,6 +157,7 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | 1021 | [Remove Outermost Parentheses](Stack/1021_Remove_Outermost_Parentheses.java) | Easy | Stack |
 | 1283 | [Find the Smallest Divisor Given a Threshold](Binary-Search/1283_Find_the_Smallest_Divisor_Given_a_Threshold.java) | Medium | Binary-Search |
 | 1342 | [Number of Steps to Reduce a Number to Zero](Recursion/1342_Number_of_Steps_to_Reduce_a_Number_to_Zero.java) | Easy | Recursion |
+| 1358 | [Number of Substrings Containing All Three Characters](Sliding-Window/1358_Number_of_Substrings_Containing_All_Three_Characters.java) | Medium | Sliding-Window |
 | 1423 | [Maximum Points You Can Obtain from Cards](Sliding-Window/1423_Maximum_Points_You_Can_Obtain_from_Cards.java) | Medium | Sliding-Window |
 | 1482 | [Minimum Number of Days to Make m Bouquets](Binary-Search/1482_Minimum_Number_of_Days_to_Make_m_Bouquets.java) | Medium | Binary-Search |
 | 1614 | [Maximum Nesting Depth of the Parentheses](Stack/1614_Maximum_Nesting_Depth_of_the_Parentheses.java) | Easy | Stack |
