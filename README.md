@@ -181,6 +181,25 @@ Profile: [Pranay Pansara](https://leetcode.com/u/hFwvrWR2IB/)
 | 4122 | [Earliest Signal Activation Times](Graphs/4122_Earliest_Signal_Activation_Times.java) | Medium | Graphs |
 | 4123 | [Minimum Cost to Delete Array](Dynamic-Programming/4123_Minimum_Cost_to_Delete_Array.java) | Hard | Dynamic-Programming |
 
+## Data structure implementations
+
+### Stack using an array
+
+A stack follows **LIFO (Last In, First Out)**: the most recently added element is removed first.
+
+`StackArray` stores its elements in a fixed-size `int[]` with capacity 10. The `top` variable holds the index of the current top element. It starts at `-1`, which means the stack is empty. `push(x)` increments `top` and stores the value at that index. `pop()` returns the value at `top` and then decrements `top`.
+
+| Operation | Description | Time |
+|---|---|---|
+| `push(x)` | Adds `x` at the next index | O(1) |
+| `pop()` | Removes and returns the top element | O(1) |
+| `top()` | Returns the top element without removing it | O(1) |
+| `size()` | Returns the number of elements (`top + 1`) | O(1) |
+
+Space complexity is O(10) because the array has a fixed capacity of 10. `push` throws `IllegalStateException` when the stack is full, and `pop`/`top` throw it when the stack is empty.
+
+File: [`StackArray.java`](Data-Structures/Stack/StackArray.java)
+
 ## Learning resources
 
 - [Striver's A2Z DSA Course/Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/)
