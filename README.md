@@ -228,6 +228,23 @@ Space complexity is O(10) because the array has a fixed capacity of 10. `push` t
 
 File: [`QueueArray.java`](Data-Structures/Queue/QueueArray.java)
 
+### Stack using a linked list
+
+`StackLinkedList` uses a singly linked list instead of a fixed-size array. Each `Node` stores an integer `data` value and a `next` reference. The `top` pointer always points to the first node, which is the top of the stack. The `size` variable keeps track of how many nodes are in the stack.
+
+`push(x)` creates a new node, links it to the current `top`, and makes it the new `top`. `pop()` saves the top node's data, moves `top` to `top.next`, and disconnects the removed node. Because both operations only change a few references, they take O(1) time and do not require traversal.
+
+| Operation | Description | Time |
+|---|---|---|
+| `push(x)` | Adds a new node at the beginning | O(1) |
+| `pop()` | Removes and returns the first node's data | O(1) |
+| `top()` | Returns the first node's data without removing it | O(1) |
+| `size()` | Returns the number of nodes | O(1) |
+
+Space complexity is O(N), where N is the number of elements. `pop` and `top` throw `IllegalStateException` when the stack is empty.
+
+File: [`StackLinkedList.java`](Data-Structures/Stack/StackLinkedList.java)
+
 ## Learning resources
 
 - [Striver's A2Z DSA Course/Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/)
