@@ -200,6 +200,34 @@ Space complexity is O(10) because the array has a fixed capacity of 10. `push` t
 
 File: [`StackArray.java`](Data-Structures/Stack/StackArray.java)
 
+### Queue using an array
+
+A queue follows **FIFO (First In, First Out)**: the element that has been waiting the longest is removed first. A stack adds and removes at the same end, while a queue adds at the rear and removes from the front.
+
+| Stack | Queue |
+|---|---|
+| LIFO | FIFO |
+| `push` and `pop` at the top | `push` at the rear, `pop` from the front |
+
+`QueueArray` uses a **circular array** of capacity 10. A normal array queue would leave unused space at the front after elements are removed. The circular array fixes this by wrapping the indexes back to 0 with `(index + 1) % size`.
+
+- `start` points to the front element.
+- `end` points to the rear element.
+- `currSize` stores the number of elements currently in the queue.
+
+When the queue is empty, `start` and `end` are both `-1`. `push(x)` moves `end` forward (or sets both pointers to 0 for the first element). `pop()` returns `q[start]` and moves `start` forward. When the last element is removed, both pointers are reset to `-1`.
+
+| Operation | Description | Time |
+|---|---|---|
+| `push(x)` | Adds `x` at the rear | O(1) |
+| `pop()` | Removes and returns the front element | O(1) |
+| `top()` | Returns the front element without removing it | O(1) |
+| `size()` | Returns `currSize` | O(1) |
+
+Space complexity is O(10) because the array has a fixed capacity of 10. `push` throws `IllegalStateException` when the queue is full, and `pop`/`top` throw it when the queue is empty.
+
+File: [`QueueArray.java`](Data-Structures/Queue/QueueArray.java)
+
 ## Learning resources
 
 - [Striver's A2Z DSA Course/Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/)
