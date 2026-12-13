@@ -30,10 +30,17 @@ Dsa/
 ├── Bit-Manipulation/         (2)
 ├── Math/                     (3)
 ├── Graphs/                   (2)
+├── Data-Structures/
+│   ├── Stack/
+│   │   ├── StackArray.java
+│   │   └── StackLinkedList.java
+│   └── Queue/
+│       ├── QueueArray.java
+│       └── QueueLinkedList.java
 └── README.md
 ```
 
-The numbers in parentheses indicate the number of LeetCode solutions in each folder.
+The numbers in parentheses indicate the number of LeetCode solutions in each folder. Data structure implementations are stored separately in `Data-Structures/`.
 
 ## Topics covered
 
@@ -244,6 +251,28 @@ File: [`QueueArray.java`](Data-Structures/Queue/QueueArray.java)
 Space complexity is O(N), where N is the number of elements. `pop` and `top` throw `IllegalStateException` when the stack is empty.
 
 File: [`StackLinkedList.java`](Data-Structures/Stack/StackLinkedList.java)
+
+### Queue using a linked list
+
+`QueueLinkedList` uses a singly linked list with two pointers:
+
+- `start` points to the first node, which is the front of the queue.
+- `end` points to the last node, which is the rear of the queue.
+
+Each `Node` stores an integer `data` value and a `next` reference. `push(x)` creates a new node and attaches it after `end`. If the queue is empty, both `start` and `end` point to the new node. `pop()` saves the first node's data, moves `start` to `start.next`, and disconnects the removed node.
+
+When the last element is removed, `start` becomes `null`, so `end` must also be set to `null`. Otherwise `end` would still point to a node that is no longer in the queue, and the next `push` would attach a new node to that stale reference.
+
+| Operation | Description | Time |
+|---|---|---|
+| `push(x)` | Adds a new node at the rear | O(1) |
+| `pop()` | Removes and returns the front node's data | O(1) |
+| `top()` | Returns the front node's data without removing it | O(1) |
+| `size()` | Returns the number of nodes | O(1) |
+
+Space complexity is O(N), where N is the number of elements. `pop` and `top` throw `IllegalStateException` when the queue is empty.
+
+File: [`QueueLinkedList.java`](Data-Structures/Queue/QueueLinkedList.java)
 
 ## Learning resources
 
